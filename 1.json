@@ -21,7 +21,7 @@
     "https://huggingface.co/Comfy-Org/ltx-2/resolve/main/split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors"
   ],
   "loras": [
-    "https://huggingface.co/Lightricks/LTX-2.3/resolve/main/ltx-2.3-22b-distilled-lora-384.safetensors",
+    "https://huggingface.co/Lightricks/LTX-2.3/resolve/main/ltx-2.3-22b-distilled-lora-384-1.1.safetensors",
     "https://huggingface.co/lynaNSFW/LTX2.3_NSFW_motion/resolve/main/LTX2.3-NSFWMOTION_00750.safetensors"
 
 
